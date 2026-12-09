@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    circle { stroke: #141414; fill: none; }
+    .p { fill: #141414; stroke: none; }
+    @media (prefers-color-scheme: dark) {
+      circle { stroke: #f2f1ee; }
+      .p { fill: #f2f1ee; }
+    }
+  </style>
+  <circle cx="16" cy="16" r="13" stroke-width="2.5"/>
+  <circle class="p" cx="16" cy="16" r="4.5"/>
+</svg>
