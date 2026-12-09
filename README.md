@@ -8,6 +8,15 @@ Eine Datei (`index.html`), keine Abhängigkeiten, keine Cookies, keine externen 
 | Sehtest inkl. SEH-Vorsorge (30 Min.) | buchbar | Timify-Link von Marco |
 | Brillen-Abholtermin | Coming soon | – |
 
+## Animation
+
+- **Hintergrund:** Pixel-Kreis wie eine Pupille mit Iris-Ringen (Canvas, ohne Bibliotheken). Atmet langsam,
+  folgt Maus bzw. Finger, zieht sich beim Tippen zusammen und schickt eine Pixel-Welle los.
+- **Laden:** Auge zeichnet sich, öffnet sich, die Pixel stellen sich von grob auf fein scharf (nur beim ersten Öffnen pro Sitzung).
+- **Buchen:** Beim Tippen schließt sich das Auge, „Kalender wird geöffnet …“, bis Timify da ist.
+- Farben: Papier `#FBFBFB`, Tinte `#050505`, Grau `#766F6E`; die Töne der Ringe stehen im Skript unter `PAL`.
+- Bei „Bewegung reduzieren“ (iOS/macOS) gibt es keine Animation, nur das ruhende Bild.
+
 ## Online stellen (GitHub Pages)
 
 **Im Browser**
