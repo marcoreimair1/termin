@@ -15,10 +15,8 @@ Eine Datei (`index.html`), keine Abhängigkeiten, keine Cookies, keine externen 
   Die Ringe enden knapp über „Termin buchen“; ab dem Titel abwärts reagiert der Hintergrund nicht (ruhiger Lesebereich).
 - **Eine Bildschirmseite:** kein Scrollen, kein Gummiband. Nur bei sehr niedrigen Bildschirmen (unter 520 px, Handy quer)
   darf gescrollt werden, damit nichts abgeschnitten wird.
-- **Laden (≈ 4,5 s, Antippen überspringt, nur beim ersten Öffnen pro Sitzung):** unscharfer Punkt →
-  **Präzision** (Punkt wird scharf, ein feiner Kreis zeichnet sich) → **Medizin** (Scan-Linie macht das Auge zu Pixeln) →
-  **Qualität** (Pixel stellen scharf) → das Auge wächst nach oben und wird zum Hintergrund.
-  Zeiten in `MS`, Wörter in `BEATS` im Skript.
+- **Start:** Die Ringe wachsen in ≈ 1,3 s Ring für Ring aus der Pupille, danach blendet der Inhalt ein
+  (alles nach ≈ 2 s da). Kein Text, keine Lade-Geschichte. Dauer in `BUILD`, Einblend-Start in `--base`.
 - **Buchen:** Beim Tippen wächst der schwarze Pfeil-Kreis über die ganze Karte, „Weiter zu TIMIFY →“, nach ≈ 0,5 s
   öffnet sich Timify. Beim Zurückkommen ist die Karte wieder normal.
 - Farben: Papier `#FBFBFB`, Tinte `#050505`, Grau `#766F6E`; die Töne der Ringe stehen im Skript unter `PAL`.
