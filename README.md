@@ -8,6 +8,8 @@ Eine Datei (`index.html`), keine Abhängigkeiten, keine Cookies, keine externen 
 | Sehtest inkl. SEH-Vorsorge (30 Min.) | buchbar | Timify-Link von Marco |
 | Brillen-Abholtermin | Coming soon | – |
 
+Unten steht ein kurzer Datenschutz-Hinweis: Die Seite fragt keine Daten ab, die Termindaten verwaltet TIMIFY (Kalender von Miller United Optics) DSGVO-konform.
+
 ## Animation
 
 - **Hintergrund:** Pixel-Auge mit Iris-Ringen und Lichtreflex (Canvas, ohne Bibliotheken). Atmet langsam,
