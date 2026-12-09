@@ -12,12 +12,15 @@ Eine Datei (`index.html`), keine Abhängigkeiten, keine Cookies, keine externen 
 
 - **Hintergrund:** Pixel-Auge mit Iris-Ringen und Lichtreflex (Canvas, ohne Bibliotheken). Atmet langsam,
   macht kleine Blicksprünge, folgt Maus bzw. Finger, zieht sich beim Tippen zusammen und schickt eine Pixel-Welle los.
-- **Laden (≈ 5,5 s, Antippen überspringt, nur beim ersten Öffnen pro Sitzung):** eine kleine Sehtest-Geschichte.
-  Unscharfer Punkt → **01 Präzision** (Pupille wird scharf, Fadenkreuz, TABO-Skala 0–180°, Achse fährt auf 175°) →
-  **02 Medizin** (Placido-Ringe, Scanner macht das Auge zu Pixeln, Netzhaut · Hornhaut · Augendruck) →
-  **03 Qualität** (Pixel stellen scharf, −1,25 → 0,00 dpt) → das Auge wächst nach oben und wird zum Hintergrund.
-  Zeiten in `MS`, Texte in `BEATS` im Skript.
-- **Buchen:** Beim Tippen schließt sich das Auge, „Kalender wird geöffnet …“, bis Timify da ist.
+  Die Ringe enden knapp über „Termin buchen“; ab dem Titel abwärts reagiert der Hintergrund nicht (ruhiger Lesebereich).
+- **Eine Bildschirmseite:** kein Scrollen, kein Gummiband. Nur bei sehr niedrigen Bildschirmen (unter 520 px, Handy quer)
+  darf gescrollt werden, damit nichts abgeschnitten wird.
+- **Laden (≈ 4,5 s, Antippen überspringt, nur beim ersten Öffnen pro Sitzung):** unscharfer Punkt →
+  **Präzision** (Punkt wird scharf, ein feiner Kreis zeichnet sich) → **Medizin** (Scan-Linie macht das Auge zu Pixeln) →
+  **Qualität** (Pixel stellen scharf) → das Auge wächst nach oben und wird zum Hintergrund.
+  Zeiten in `MS`, Wörter in `BEATS` im Skript.
+- **Buchen:** Beim Tippen wächst der schwarze Pfeil-Kreis über die ganze Karte, „Weiter zu TIMIFY →“, nach ≈ 0,5 s
+  öffnet sich Timify. Beim Zurückkommen ist die Karte wieder normal.
 - Farben: Papier `#FBFBFB`, Tinte `#050505`, Grau `#766F6E`; die Töne der Ringe stehen im Skript unter `PAL`.
 - Bei „Bewegung reduzieren“ (iOS/macOS) gibt es keine Animation, nur das ruhende Bild.
 
